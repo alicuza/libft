@@ -6,7 +6,7 @@
 /*   By: sancuta <sancuta@student.42vienna.com      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/29 16:39:55 by sancuta           #+#    #+#             */
-/*   Updated: 2026/11/04 19:23:52 by sancuta          ###   ########.fr       */
+/*   Updated: 2026/12/02 14:48:52 by sancuta          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,6 +52,8 @@ typedef enum e_write_type
 int		ft_isalpha(int c);
 int		ft_issign(int c);
 int		ft_isspace(int c);
+int		ft_isblank(int c);
+int		ft_isnewline(int c);
 int		ft_isdigit(int c);
 int		ft_isalnum(int c);
 int		ft_isascii(int c);
@@ -79,6 +81,7 @@ double	ft_atod(const char *nptr);
 size_t	word_len(const char *s, char del);
 size_t	count_words(const char *s, char del);
 size_t	sig_digits_strlen(const char *nbr);
+size_t	sig_double_strlen(const char *nbr);
 
 /* libc functions that rely on malloc */
 

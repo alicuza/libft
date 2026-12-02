@@ -6,7 +6,7 @@
 #    By: sancuta <sancuta@student.42vienna.com      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/16 23:38:42 by sancuta           #+#    #+#              #
-#    Updated: 2026/11/04 20:57:19 by sancuta          ###   ########.fr        #
+#    Updated: 2026/12/02 14:50:31 by sancuta          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -50,6 +50,8 @@ SRCS = \
 		ft_isalpha.c \
 		ft_issign.c \
 		ft_isspace.c \
+		ft_isblank.c \
+		ft_isnewline.c \
 		ft_isdigit.c \
 		ft_isalnum.c \
 		ft_isascii.c \
@@ -99,6 +101,7 @@ SRCS = \
 		ft_lstmap.c \
 		handle_exit.c \
 		sig_digits_strlen.c \
+		sig_double_strlen.c \
 		$(PRINTF_DIR)/ft_get_form_spec.c \
 		$(PRINTF_DIR)/ft_printf.c \
 		$(PRINTF_DIR)/ft_printf_padding.c \
